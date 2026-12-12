@@ -74,7 +74,7 @@
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="System.Text.Json" Version="10.0.7" OutputItemType="Analyzer" PrivateAssets="all" GeneratePathProperty="true" />
+        <PackageReference Include="System.Text.Json" Version="10.0.16" OutputItemType="Analyzer" PrivateAssets="all" GeneratePathProperty="true" />
         <PackageReference Include="YamlDotNet" Version="17.0.1" OutputItemType="Analyzer" PrivateAssets="all" GeneratePathProperty="true" />
         <PackageReference Include="SharpYaml" Version="2.1.4" OutputItemType="Analyzer" PrivateAssets="all" GeneratePathProperty="true" />
     </ItemGroup>
