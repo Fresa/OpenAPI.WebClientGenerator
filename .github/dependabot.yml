@@ -1,0 +1,10 @@
+version: 2
+updates:
+  # The library declares the lowest versions it supports, so it is never patched.
+  - package-ecosystem: nuget
+    directory: /src/OpenAPI.WebClientGenerator
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    ignore:
+      - dependency-name: "*"
