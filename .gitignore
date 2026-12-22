@@ -55,6 +55,7 @@ nunit-*.xml
 .idea/
 .claude/
 .NCrunch_OpenAPI.WebClientGenerator/
+*.user
 
 # ApiCompat baseline assemblies
 !**/LastMajorVersionBinary/*.dll
